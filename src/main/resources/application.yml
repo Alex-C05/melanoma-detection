@@ -1,0 +1,78 @@
+server:
+  port: 8888
+  servlet:
+    session:
+      timeout: 60
+
+app:
+  upload-dir: uploads
+
+spring:
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 20MB
+  mvc:
+    servlet:
+      load-on-startup: 1
+    pathmatch:
+      matching-strategy: ant-path-matcher
+  datasource:
+    druid:
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      url: jdbc:mysql://127.0.0.1:3306/melanin?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&useSSL=false&allowPublicKeyRetrieval=true
+      username: root
+      password: 507024
+  redis:
+    host: 127.0.0.1
+    port: 6379
+  banner:
+    charset: UTF-8
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT-8
+  main:
+    allow-bean-definition-overriding: true
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: AUTO
+
+mybatis:
+  mapper-locations: classpath:mapper/*Mapper.xml
+  type-aliases-package: com.melanin.model.entity
+
+# 黑色素瘤检测API配置（Python FastAPI）
+# server.py 默认端口 8000，路径 /predict/base64
+# model_api.py 路径 /api/v1/predict/base64；未配置 predict-path 时后端会自动依次尝试两者
+melanoma-api:
+  base-url: http://127.0.0.1:8000
+  # predict-path: /predict/base64
+  connect-timeout: 30000
+  socket-timeout: 60000
+#knife4j:
+#  enable: true
+
+# 模型增量训练配置
+training:
+  auto-trigger-threshold: 100
+  check-interval-ms: 3600000
+  python-service-url: http://127.0.0.1:8000
+  python-script-path: D:\ZFile\Melanoma detection
+  # 可选：D:\ZFile\Melanoma detection\.venv\Scripts\python.exe
+  python-executable: D:\ZFile\Melanoma detection\.venv\Scripts\python.exe
+  # 实际图片上传目录（Java 后端运行时的当前工作目录 + app.upload-dir）
+  # Java 将图片保存到项目根目录的 uploads/ 下（通过 app.upload-dir 配置）
+  image-base-dir: D:\ZFile\melanoma-detection-backend\uploads
+  model-weights-path: D:\ZFile\Melanoma detection\predict\resnet50_best_model.pth
+  incremental-weights-dir: D:\ZFile\Melanoma detection\incremental_weights
+  arch: resnet50
+  epochs: 5
+  learning-rate: 1.0E-5
+  batch-size: 8
+  min-confidence: 0.7
+  auto-deploy: false
