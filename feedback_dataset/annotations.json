@@ -1,0 +1,308 @@
+{
+  "total_samples": 33,
+  "vote_1_count": 29,
+  "vote_0_count": 4,
+  "min_confidence_filter": 0.7,
+  "low_confidence_skipped": 5,
+  "no_cls_skipped": 0,
+  "missing_image_skipped": 0,
+  "images": [
+    {
+      "id": 1,
+      "file_name": "000001.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.8879,
+      "user_vote": 1,
+      "detection_id": 51,
+      "user_id": 12
+    },
+    {
+      "id": 2,
+      "file_name": "000002.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.8533,
+      "user_vote": 1,
+      "detection_id": 52,
+      "user_id": 12
+    },
+    {
+      "id": 3,
+      "file_name": "000003.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.7302,
+      "user_vote": 0,
+      "detection_id": 53,
+      "user_id": 12
+    },
+    {
+      "id": 4,
+      "file_name": "000004.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.8415,
+      "user_vote": 1,
+      "detection_id": 54,
+      "user_id": 12
+    },
+    {
+      "id": 5,
+      "file_name": "000005.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.8309,
+      "user_vote": 1,
+      "detection_id": 55,
+      "user_id": 12
+    },
+    {
+      "id": 6,
+      "file_name": "000006.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.8415,
+      "user_vote": 1,
+      "detection_id": 50,
+      "user_id": 11
+    },
+    {
+      "id": 7,
+      "file_name": "000007.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.7104,
+      "user_vote": 1,
+      "detection_id": 48,
+      "user_id": 11
+    },
+    {
+      "id": 8,
+      "file_name": "000008.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9622,
+      "user_vote": 1,
+      "detection_id": 37,
+      "user_id": 10
+    },
+    {
+      "id": 9,
+      "file_name": "000009.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9851,
+      "user_vote": 1,
+      "detection_id": 38,
+      "user_id": 10
+    },
+    {
+      "id": 10,
+      "file_name": "000010.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.7135,
+      "user_vote": 1,
+      "detection_id": 36,
+      "user_id": 10
+    },
+    {
+      "id": 11,
+      "file_name": "000011.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9902,
+      "user_vote": 0,
+      "detection_id": 33,
+      "user_id": 9
+    },
+    {
+      "id": 12,
+      "file_name": "000012.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9903,
+      "user_vote": 1,
+      "detection_id": 34,
+      "user_id": 9
+    },
+    {
+      "id": 13,
+      "file_name": "000013.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9778,
+      "user_vote": 1,
+      "detection_id": 35,
+      "user_id": 9
+    },
+    {
+      "id": 14,
+      "file_name": "000014.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9587,
+      "user_vote": 1,
+      "detection_id": 32,
+      "user_id": 4
+    },
+    {
+      "id": 15,
+      "file_name": "000015.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9917,
+      "user_vote": 1,
+      "detection_id": 23,
+      "user_id": 6
+    },
+    {
+      "id": 16,
+      "file_name": "000016.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9669,
+      "user_vote": 1,
+      "detection_id": 20,
+      "user_id": 4
+    },
+    {
+      "id": 17,
+      "file_name": "000017.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.7789,
+      "user_vote": 1,
+      "detection_id": 18,
+      "user_id": 4
+    },
+    {
+      "id": 18,
+      "file_name": "000018.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9616,
+      "user_vote": 1,
+      "detection_id": 4,
+      "user_id": 4
+    },
+    {
+      "id": 19,
+      "file_name": "000019.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.9606,
+      "user_vote": 1,
+      "detection_id": 16,
+      "user_id": 5
+    },
+    {
+      "id": 20,
+      "file_name": "000020.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.9606,
+      "user_vote": 1,
+      "detection_id": 15,
+      "user_id": 5
+    },
+    {
+      "id": 21,
+      "file_name": "000021.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9504,
+      "user_vote": 1,
+      "detection_id": 14,
+      "user_id": 5
+    },
+    {
+      "id": 22,
+      "file_name": "000022.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.8733,
+      "user_vote": 0,
+      "detection_id": 13,
+      "user_id": 5
+    },
+    {
+      "id": 23,
+      "file_name": "000023.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.9685,
+      "user_vote": 1,
+      "detection_id": 10,
+      "user_id": 5
+    },
+    {
+      "id": 24,
+      "file_name": "000024.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.9083,
+      "user_vote": 1,
+      "detection_id": 12,
+      "user_id": 5
+    },
+    {
+      "id": 25,
+      "file_name": "000025.jpg",
+      "ai_class": "malignant",
+      "ai_confidence": 0.9685,
+      "user_vote": 1,
+      "detection_id": 11,
+      "user_id": 5
+    },
+    {
+      "id": 26,
+      "file_name": "000026.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.987,
+      "user_vote": 1,
+      "detection_id": 9,
+      "user_id": 5
+    },
+    {
+      "id": 27,
+      "file_name": "000027.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9131,
+      "user_vote": 1,
+      "detection_id": 8,
+      "user_id": 5
+    },
+    {
+      "id": 28,
+      "file_name": "000028.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9504,
+      "user_vote": 1,
+      "detection_id": 7,
+      "user_id": 5
+    },
+    {
+      "id": 29,
+      "file_name": "000029.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9294,
+      "user_vote": 0,
+      "detection_id": 6,
+      "user_id": 4
+    },
+    {
+      "id": 30,
+      "file_name": "000030.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9566,
+      "user_vote": 1,
+      "detection_id": 5,
+      "user_id": 4
+    },
+    {
+      "id": 31,
+      "file_name": "000031.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9616,
+      "user_vote": 1,
+      "detection_id": 3,
+      "user_id": 4
+    },
+    {
+      "id": 32,
+      "file_name": "000032.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9882,
+      "user_vote": 1,
+      "detection_id": 2,
+      "user_id": 4
+    },
+    {
+      "id": 33,
+      "file_name": "000033.jpg",
+      "ai_class": "benign",
+      "ai_confidence": 0.9587,
+      "user_vote": 1,
+      "detection_id": 1,
+      "user_id": 4
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# YOLOv10 训练用（路径相对于本文件所在目录的父级或绝对路径）
+path: D:/黑色素/作品集/CODE/melanoma_yolo_dataset
+train: images/train
+val: images/val
+# 测试集仅用于离线评估时可改为 images/test，或保持 val 为验证
+test: images/test
+
+names:
+  0: malignant
+  1: benign
+nc: 2
